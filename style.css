@@ -1,0 +1,1112 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,100..900;1,100..900&family=Heebo:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding:0;
+}
+
+header {
+    background-color: rgba(186, 189, 192,0.7);
+    position: fixed;
+    top: 0;
+    padding: 1rem;
+    width: 100%;
+    height: 6.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+    box-shadow: 1px 1px 1px 1px black;
+}
+
+.humburger {
+    display: none;
+}
+
+.Desktop-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 3rem;
+    line-height: 4.5rem;
+    font-weight: 700;
+    color: #FFF;
+    text-transform: uppercase;
+    margin-left: 1.25rem;
+}
+
+.logo span {
+    color: #ee664e;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu li {
+    list-style: none;
+}
+
+.menu li a {
+    text-decoration: none;
+    font-size: 1rem;
+    line-height: 1.4375rem;
+    font-weight: 500;
+    color: #FFF;
+    padding: 0.625rem 1.25rem;
+    text-transform: uppercase;
+}
+
+.menu li a:hover {
+    color: #ee664e;
+}
+
+.signup-btn {
+    font-size: 0.8125rem;
+    line-height: 0.9375rem;
+    font-weight: 400;
+    color: #FFF;
+    background-color: #ee664e;
+    padding: 0.625rem 1.25rem;
+    border: none;
+}
+
+.signup-btn:hover {
+    color: #232d39;
+    background-color: #d7705e;
+}
+
+.mopile-menu {
+    display: none;
+}
+
+/* Hero Section */
+.Hero{
+
+    position: relative;
+    height: 100vh;
+    background-color: red;
+    overflow: hidden;
+}
+
+.Hero video{
+     position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+    
+}
+
+.contet-Hero{
+    position: relative;
+    z-index: 1;
+    color: white;
+    /* background-color: red; */
+    text-transform: uppercase;
+    padding: 1.875rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 9.375rem;
+
+}
+
+.contet-Hero h6{
+
+    font-size: 1.125rem;
+    line-height: 1.6875rem;
+    font-weight: 800;
+    color: #FFF;
+
+}
+
+.contet-Hero h2{
+
+    font-size: 5.25rem;
+    line-height: 7.875rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #FFF;
+}
+
+.contet-Hero h2 em{
+
+    color: #ee664e;
+    font-style: normal;
+}
+
+
+.contet-Hero .becom-member{
+
+    background-color: #EE664E;
+    color: #FFF;
+    padding: 0.7rem 1.0625rem;
+    border: none;
+    
+
+
+}
+
+.contet-Hero .becom-member a{
+
+    text-decoration: none;
+    color: #FFF;
+      font-size: 0.8125;
+    line-height: 0.9375;
+    font-weight: 400;
+}
+.contet-Hero .becom-member a:hover{
+
+    color: #232d39;
+}
+
+/* choose-program */
+
+.choose-program{
+
+    min-height: 100vh;
+    background-color: white;
+
+}
+
+.content-choose{
+
+    text-align: center;
+    margin-block: 110px;
+    padding: 10px;
+    
+    
+}
+
+.content-choose h2{
+
+    font-size: 1.75rem;
+    line-height: 2.625;
+    font-weight: 800;
+    color: #232d39;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+
+}
+
+
+.content-choose h2 em{
+
+    color: #ee664e;
+    font-style: normal;
+}
+
+.content-choose i{
+
+    font-size: 2rem;
+    color: #ee664e;
+    margin-bottom: 5px;
+
+}
+
+.content-choose p{
+
+    font-size: 14px;
+    line-height: 25px;
+    font-weight: 400;
+    color: #7a7a7a;
+    margin-top: 8px;
+}
+
+.choose-courses{
+
+    margin: 0px 50px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+
+}
+
+.course{
+
+    display: flex;
+    padding: 10px;
+}
+
+.course-content{
+
+    margin-left: 5px;
+    padding: 10px;
+}
+
+.course-content h4{
+
+    font-size: 1rem;
+    line-height: 1.4375rem;
+    font-weight: 700;
+    color: #000;
+}
+
+.course-content p{
+
+    font-weight: 400;
+}
+
+.course-content .discover-more{
+
+    text-decoration: none;
+    font-weight: 400;
+    color: #ee664e;
+    margin-left: 20px;
+}
+a{
+    text-decoration: none;
+    color: blue;
+}
+
+
+/* don't-think */
+
+.dont-think{
+    height: 70vh;
+  width: 100%;
+  background-image: url('https://raw.githubusercontent.com/technext/training-studio/main/assets/images/cta-bg.jpg?utm_source=chatgpt.com');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-align: center;
+  margin-top: 100px;
+
+}
+
+.dont-think .content-dont-think{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 120px;
+   
+    color: #fff;
+}
+.dont-think .content-dont-think h2{
+
+    font-size: 2.25rem;
+    line-height: 3.375rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.dont-think .content-dont-think h2 em{
+
+    color: #ee664e;
+    font-style: normal;
+}
+
+.dont-think .content-dont-think p{
+
+    font-size: 1rem;
+    line-height: 1.4375rem;
+    margin-bottom: 10px;
+
+}
+
+.content-dont-think .becom-member{
+
+    background-color: #EE664E;
+    color: #FFF;
+    padding: 0.7rem 1.0625rem;
+    border: none;
+    margin-top: 10px;
+
+
+}
+
+.content-dont-think .becom-member a{
+
+    text-decoration: none;
+    color: #FFF;
+      font-size: 0.8125;
+    line-height: 0.9375;
+    font-weight: 400;
+}
+.content-dont-think.becom-member a:hover{
+
+    color: #232d39;
+}
+
+/* Our Classes */
+
+.our-classes{
+
+     min-height: 100vh;
+    background-color: white;
+}
+
+.Classes{
+
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+   gap: 10px;
+    margin: 0 50px;
+    
+}
+
+
+.class{
+   grid-column: 1/span 2;
+   padding: 20px;
+  
+   
+
+  
+    
+
+}
+
+.class .class1{
+
+  box-shadow: 1px 1px 1px 1px rgba(88, 86, 86, 0.2);
+   border-radius: 4px;
+   margin-bottom: 10px;
+   padding: 35px;
+   
+   
+  
+
+}
+
+.class .class1 a{
+
+    font-size: 1.1875rem;
+    line-height: 1.8125rem;
+    font-weight: 600;
+    text-transform: capitalize;
+     color: #232d39;
+    
+  
+
+}
+
+.View-all-schedule{
+
+    width: 100%;
+    border-radius: 6px;
+    background-color: #ee664e;
+    padding: 20px;
+    border: none;
+    color: #FFF;
+    font-size: 1.1875rem;
+    line-height: 1.375;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.content-class{
+    
+    grid-column: 3/span 3;
+    padding: 20px;
+
+
+    
+    
+}
+
+.content-class img{
+
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.content-class h4{
+
+    font-size: 1.4375rem;
+    line-height: 2.125rem;
+    font-weight: 700;
+    color: #232d39;
+    margin-block: 5px;
+    padding: 10px;
+}
+
+.content-class p{
+
+    font-size: 0.875rem;
+    line-height: 1.3125rem;
+    font-weight: 400;
+    color: #7a7a7a;
+    padding: 10px;
+    margin-block: 5px;
+}
+
+.content-class button{
+
+    background-color: #ee664e;
+    padding: 10px 20px;
+    margin-left: 7px;
+    margin-top: 10px;
+    border: none;
+
+}
+
+.content-class button a{
+
+    text-decoration: none;
+    color: #FFF;
+    font-size: 13px;
+}
+
+/* Our schedule */
+
+.our-schedule{
+     height: auto;
+  width: 100%;
+  background-image: url('https://raw.githubusercontent.com/technext/training-studio/main/assets/images/schedule-bg.jpg?utm_source=chatgpt.com');
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  text-align: center;
+  margin-top: 100px;
+  padding-block: 100px;
+   
+}
+
+.our-schedule-content{
+
+    margin-inline: 100px;
+    text-align: center;
+    padding-top: 120px;
+ 
+
+
+}
+
+.our-schedule-content h2{
+
+    font-size: 1.75rem;
+    line-height: 2.625rem;
+    font-weight: 800;
+    margin-bottom: 0.625rem;
+    color: #FFF;
+    
+    
+}
+
+.our-schedule-content h2 em{
+
+    color: #ee664e;
+    font-style: normal;
+
+}
+
+.our-schedule-content .love-icon{
+
+    margin-block: 10px;
+}
+
+.our-schedule-content p{
+
+    font-size: 0.875rem;
+    line-height: 1.5625rem;
+    color: #FFF;
+    font-weight: 400;
+    
+}
+
+.days{
+
+    margin-top: 70px;
+    color: #fff;
+    padding: 1.875rem;
+    font-size: 1rem;
+    line-height: 1.4375rem;
+    font-weight: 400;
+}
+
+.days span:hover{
+
+    color: #ee664e;
+}
+
+#monday{
+
+    color: #ee664e;
+}
+
+
+.table-schadule{
+
+    margin: 25px auto;
+   width: 80%;
+    text-align: center;
+    
+    border-collapse: collapse;
+    color: white;
+    text-transform: capitalize;
+    
+}
+
+.table-schadule td {
+
+    border: 1px solid white;
+    padding: 40px 20px;
+     font-size: 0.8125rem;
+    font-weight: 600;
+   
+}
+
+/* Extra trainers */
+
+.extra-trainers{
+
+    min-height: 100vh;
+    padding: 40px;
+    background-color: white;
+    text-align: center;
+
+
+}
+
+.extra-trainers-content{
+
+   
+     padding-top: 150px;
+    max-width: 700px;
+    margin-inline: auto;
+}
+
+.extra-trainers-content h2{
+
+    font-size: 1.75rem;
+    line-height: 2.625rem;
+    font-weight: 800px;
+    color: #232d39;
+}
+
+.extra-trainers-content h2 em{
+
+    color: #ee664e;
+    font-style: normal;
+    margin-bottom: 10px;
+}
+
+
+.extra-trainers-content img{
+
+    margin-block: 15px;
+
+}
+
+.extra-trainers-content p{
+
+font-size: 0.875rem;
+line-height: 1.5625rem;
+font-weight: 400;
+color: #7a7a7a;
+margin-top: 10px;
+}
+
+.container-cards{
+    background-color: rgba(196, 202, 210, 0.2);
+    width: 90%;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    margin-top: 50px;
+   
+
+}
+
+.container-cards .card{
+
+    
+    background-color: white;
+    border-radius: 4px;
+    padding: 25px;
+    box-shadow: 2px 2px 2px 2px rgba(205, 203, 203);
+
+}
+
+.container-cards .card img{
+
+    border-radius: 8px;
+    width: 90%;
+    
+
+}
+
+.card-content{
+
+    text-align: start;
+    margin-left: 10px;
+    
+}
+
+.card-content span{
+
+    color: #ed563b;
+    font-size: 0.875rem;
+    line-height: 1.5625rem;
+    font-weight: 400;
+    margin-block: 10px;
+    
+}
+
+.card-content h4{
+
+    font-size: 19px;
+    line-height: 29px;
+    font-weight: 600;
+    color: #232d39;
+    margin-block: 10px;
+}
+
+.card-content p{
+    font-size: 0.875rem;
+    line-height: 1.5625rem;
+    font-weight: 400;
+    margin-block: 10px;
+    color: #7a7a7a;
+    
+}
+
+/* contact-us */
+
+.contact-us{
+
+    min-height: 100vh;
+    margin-top: 50px;
+    padding: 30px;
+
+
+}
+
+.contact-loc{
+
+    display: flex;
+    
+}
+
+.contact-us .contact-loc form{
+
+    display: flex;
+    flex-direction: column;
+   width: 45%;
+   margin-left: 10px;
+    
+}
+
+
+.contact-us .contact-loc form input{
+
+    padding: 10px;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.contact-us .contact-loc form textarea{
+
+    padding: 50px;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.contact-us .contact-loc form button{
+    margin-top: 15px;
+    margin-inline: auto;
+    border: none;
+    padding: 10px 20px;
+    background-color: #EE664E;
+    color: #FFF;
+    /* width: 100px; */
+}
+
+footer{
+
+    text-align: center;
+    margin: 20px;
+    font-size: 0.8125rem;
+    line-height: 1.1875rem;
+    font-weight: 400;
+    color: #232d39;
+}
+
+footer em{
+
+color: #ee664e;
+font-style: normal;
+}
+
+
+
+/* tablet and phones */
+
+@media(max-width:770px)  {
+
+    .Desktop-menu {
+        display: none;
+    }
+
+    header {
+        height: 4.3rem;
+        background-color: #f5f1f1;
+    }
+
+    .logo {
+        text-align: start;
+        margin-left: 0px;
+        color: #232d39;
+        font-size: 2rem;
+        line-height: 3rem;
+        white-space: nowrap;
+    }
+
+    .mopile-menu {
+        background-color: rgb(247, 232, 229);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        right: 0;
+        left: 0;
+        top: 4.3rem;
+        transform: translateX(0%);
+        transition: transform 350ms ease-in-out;
+    }
+
+    .mopile-menu .menu {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding-top: 40px;
+    }
+
+    .mopile-menu .menu li a {
+        color: #232d39;
+    }
+
+    .signup-btn {
+        text-transform: uppercase;
+        margin: 5px;
+    }
+
+    .humburger {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        background-color: #5f6ad4;
+        width: 50px;
+        height: 50px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        font-size: 2rem;
+        z-index: 11;
+    }
+
+    .mopile-menu[data-Visible="false"] {
+        transform: translateX(100%);
+    }
+
+    i[data-Visible="true"] {
+        display: block;
+    }
+
+    i[data-Visible="false"] {
+        display: none;
+    }
+
+    /* Hero in mopile fonts */
+
+        .contet-Hero{
+
+            margin-top: 4.375rem;
+            padding: 20px;
+        }
+
+    .contet-Hero h6{
+
+        font-size: 0.8125rem;
+        line-height: 1.125rem;
+        font-weight: 800;
+    }
+
+    .contet-Hero h2{
+
+        font-size: 4rem;
+        line-height: 6.0625rem;
+        font-weight: 800;
+        margin-bottom: 0px;
+       
+    }
+
+    .choose-courses{
+
+        display: grid;
+        grid-template-columns: 1fr;
+          
+    margin: 0 15px;
+    }
+
+   .Classes{
+
+    display: grid;
+    grid-template-columns: 1fr;
+   }
+
+   .class{
+
+    grid-column: 1/ span 1;
+   }
+   
+   .content-class{
+
+    grid-column: 1/span 1;
+   }
+
+   
+   /* dont think */
+   .dont-think{
+
+    height: 100vh;
+   }
+   
+   /* Our Schedule */
+.our-schedule {
+
+    background-size: cover;
+    background-position: center;
+}
+
+   .our-schedule .table-schadule td{
+
+    padding: 10px;
+    font-size: 0.625rem;
+    line-height: 0.9375rem;
+
+   }
+
+   /* extra Trainers */
+
+   .extra-trainers {
+        padding: 15px;
+    }
+
+    .extra-trainers-content {
+        padding-top: 60px;
+    }
+   .container-cards{
+
+    grid-template-columns: 1fr;
+   }
+
+   .extra-trainers p{
+
+    margin-inline: 15px;
+   }
+
+
+   /* contact-loc */
+   .contact-loc{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+   }
+
+   .contact-loc iframe{
+
+    width: 100%;
+   }
+
+  .contact-us .contact-loc form{
+
+    text-align: center;
+    padding-block: 20px;
+    width: 90%;
+    margin: 0px;
+   }
+
+   .contact-us .contact-loc form textarea {
+    padding: 15px;
+    width: 100%;
+}
+}
+
+@media(max-width:400px) {
+
+    .logo {
+        font-size: 1.3rem;
+    }
+
+    .humburger {
+        width: 40px;
+        height: 40px;
+        font-size: 1.5rem;
+    }
+
+      .course {
+        display: block;
+    }
+
+    .course img {
+        float: left;
+        margin-right: 15px;
+        margin-bottom: 10px;
+    }
+
+    .course-content {
+        margin-left: 0;
+        padding: 0;
+    }
+
+    .our-schedule {
+
+    background-size: cover;
+    background-position: center;
+}
+
+   .our-schedule .table-schadule td{
+
+    padding: 10px;
+    font-size: 0.625rem;
+    line-height: 0.9375rem;
+
+   }
+   
+ .contet-Hero h2 {
+        font-size: 2rem;
+        line-height: 1.4;
+    }
+
+    .our-schedule-content {
+        margin-inline: 15px;
+    }
+
+    .content-dont-think h2 {
+        font-size: 1.5rem;
+        line-height: 1.4;
+    }
+
+    .content-choose p {
+    max-width: 600px;
+    margin-inline: auto;
+}
+.our-classes .content-class p{
+
+    max-width: 600px;
+    margin-inline: auto;
+}
+
+.content-class {
+    padding: 20px;
+}
+
+.content-class p {
+    padding: 10px;
+}
+
+.Classes {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 0 15px;
+}
+
+.class {
+    grid-column: 1 / span 1;
+}
+
+.content-class {
+    grid-column: 1 / span 1;
+}
+.extra-trainers{
+    
+
+margin-inline: 15px;
+
+}
+     
+}
+
+@media (max-width:300px) {
+
+    header {
+        padding: 5px;
+    }
+
+    .logo {
+        font-size: 0.9rem;
+        margin-left: 0;
+    }
+
+    .humburger {
+        width: 30px;
+        height: 30px;
+        font-size: 1rem;
+    }
+
+    .contet-Hero h2 {
+        font-size: 1.5rem;
+        line-height: 1.4;
+    }
+
+    .choose-courses {
+        margin: 0 5px;
+    }
+
+    .course-content {
+        min-width: 0;
+        padding: 5px;
+    }
+
+    .Classes {
+        grid-template-columns: minmax(0, 1fr);
+        margin: 0 5px;
+    }
+
+    .class {
+        grid-column: 1;
+        padding: 5px;
+    }
+
+    .content-class {
+        grid-column: 1;
+        padding: 5px;
+        min-width: 0;
+    }
+
+    .content-class p {
+        padding: 5px 0;
+    }
+
+    .our-schedule-content {
+        margin-inline: 5px;
+    }
+
+    .content-dont-think h2 {
+        font-size: 1.2rem;
+        line-height: 1.4;
+    }
+
+}
